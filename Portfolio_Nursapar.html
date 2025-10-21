@@ -1,0 +1,282 @@
+<!--
+  Portfolio_Nursapar.html
+  Простой адаптивный HTML-портфолио, готовый к правкам.
+  Инструкция: сохраните этот файл как Portfolio_Nursapar.html и откройте в браузере.
+  Замените текст, изображения и ссылки на свои.
+-->
+
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Портфолио — Джанибеков Нұрсапар</title>
+  <meta name="description" content="Портфолио Джанибекова Нұрсапара — проекты, навыки и контакты.">
+  <style>
+    :root{
+      --bg:#0f1724; /* тёмный фон */
+      --card:#0b1220;
+      --accent:#3b82f6;
+      --muted:#94a3b8;
+      --glass: rgba(255,255,255,0.03);
+      --radius:12px;
+      --maxw:1100px;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      background:linear-gradient(180deg,#061022 0%, #091226 100%);
+      color:#e6eef8;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+      padding:32px 16px;
+      display:flex;justify-content:center;
+    }
+    .container{width:100%;max-width:var(--maxw)}
+
+    header{
+      display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:28px;
+    }
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{
+      width:56px;height:56px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#7c3aed);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:18px;color:white;box-shadow:0 6px 18px rgba(59,130,246,0.14)
+    }
+    h1{margin:0;font-size:20px}
+    p.lead{margin:0;color:var(--muted)}
+
+    nav a{color:var(--muted);text-decoration:none;margin-left:14px;font-size:14px}
+    nav a:hover{color:var(--accent)}
+
+    .profile{
+      display:grid;grid-template-columns:1fr 320px;gap:20px;align-items:start;margin-bottom:28px;
+    }
+
+    .card{background:var(--card);padding:20px;border-radius:var(--radius);box-shadow:0 8px 30px rgba(2,6,23,0.6)}
+
+    .about h2{margin-top:0}
+    .avatar{
+      width:100%;height:320px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);display:flex;align-items:center;justify-content:center;border-radius:10px;overflow:hidden;position:relative
+    }
+    .avatar img{width:100%;height:100%;object-fit:cover}
+    .contact-list{display:flex;flex-direction:column;gap:12px}
+    .skill-badge{display:inline-block;padding:6px 10px;border-radius:999px;background:var(--glass);color:var(--muted);font-size:13px;margin:6px 6px 0 0}
+
+    .projects{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+    .project{padding:14px;border-radius:12px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);min-height:140px;display:flex;flex-direction:column;justify-content:space-between}
+    .project h3{margin:0 0 6px 0}
+    .project p{margin:0;color:var(--muted);font-size:14px}
+    .project .tags{margin-top:10px}
+
+    footer{margin-top:28px;color:var(--muted);text-align:center;font-size:14px}
+
+    /* responsive */
+    @media (max-width:880px){
+      .profile{grid-template-columns:1fr}
+      .avatar{height:220px}
+      header{flex-direction:column;align-items:flex-start;gap:10px}
+    }
+
+    /* small niceties */
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:linear-gradient(90deg,var(--accent),#7c3aed);color:white;text-decoration:none;font-weight:600}
+    .muted{color:var(--muted)}
+    .row{display:flex;gap:12px;flex-wrap:wrap}
+    .section-title{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">JN</div>
+        <div>
+          <h1>Джанибеков Нұрсапар</h1>
+          <p class="lead">Студент, педагог информатики и робототехники — проекты, навыки, контакты</p>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">Обо мне</a>
+        <a href="#projects">Проекты</a>
+        <a href="#skills">Навыки</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+    </header>
+
+    <section class="profile">
+      <div class="card about" id="about">
+        <h2>Обо мне</h2>
+        <p class="muted">Привет! Я Нұрсапар — будущий преподаватель информатики и робототехники. Люблю создавать простые, понятные интерфейсы, собирать роботов и решать алгоритмические задачи.</p>
+
+        <div style="margin-top:14px">
+          <h3>Коротко</h3>
+          <ul class="muted">
+            <li>Учебное направление: Педагог информатики и робототехники</li>
+            <li>Языки: казахский (родной), русский — свободно, английский — C1</li>
+            <li>Интересы: Web, робототехника, алгоритмы, преподавание</li>
+          </ul>
+        </div>
+
+        <div style="margin-top:12px">
+          <h3>Опыт и достижения</h3>
+          <p class="muted">Участник областных и республиканских олимпиад по программированию и робототехнике. Готовлюсь к IELTS и проектной деятельности.</p>
+        </div>
+      </div>
+
+      <aside class="card" style="padding-top:16px">
+        <div class="avatar">
+          <!-- Замените src на своё фото -->
+          <img src="https://drive.google.com/file/d/10FH9YV1dYcgcEDakvXxY8bZMXciyVtIJ/view?usp=sharing" alt="Аватар">
+        </div>
+
+        <div style="margin-top:12px">
+          <h3>Контакты</h3>
+          <div class="contact-list">
+            <div class="muted">Email: <strong>nnurik667.com</strong></div>
+            <div class="muted">Город: Алматы</div>
+            <div class="muted">Телефон: +7 (702) 436-00-01</div>
+          </div>
+        </div>
+
+        <div style="margin-top:12px">
+          <h3>Социальные сети</h3>
+          <div class="row">
+            <a class="btn" href="https://www.instagram.com/dzhnurs?igsh=MXgxc3Q4aTRrc2s0Nw%3D%3D&utm_source=qr">Instagram</a>
+            <a class="btn" href="https://t.me/stnurrige">Telegram</a>
+          </div>
+        </div>
+
+        <div style="margin-top:12px">
+          <h3>Навыки</h3>
+          <div>
+            <span class="skill-badge">HTML</span>
+            <span class="skill-badge">CSS</span>
+            <span class="skill-badge">JavaScript</span>
+            <span class="skill-badge">Python</span>
+            <span class="skill-badge">MySQL</span>
+            <span class="skill-badge">Роботехника</span>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="card" id="projects" style="margin-bottom:18px">
+      <div class="section-title">
+        <h2 style="margin:0">Проекты</h2>
+        <div class="muted">Ниже — примеры ваших работ. Замените на реальные ссылки и описания.</div>
+      </div>
+
+      <div class="projects">
+        <article class="project">
+          <div>
+            <h3>Сайт-альбом по робототехнике</h3>
+            <p>Небольшой информационный сайт о школьных робототехнических проектах с фото и описанием.</p>
+          </div>
+          <div class="tags">
+            <span class="skill-badge">HTML</span>
+            <span class="skill-badge">CSS</span>
+          </div>
+        </article>
+
+        <article class="project">
+          <div>
+            <h3>Система учёта задач (ToDo)</h3>
+            <p>Веб-приложение для управления задачами с сохранением в MySQL.</p>
+          </div>
+          <div class="tags">
+            <span class="skill-badge">JavaScript</span>
+            <span class="skill-badge">MySQL</span>
+          </div>
+        </article>
+
+        <article class="project">
+          <div>
+            <h3>Алгоритмические решения</h3>
+            <p>Решения задач по структур данных и алгоритмам (олимпиадная подготовка).</p>
+          </div>
+          <div class="tags">
+            <span class="skill-badge">C++</span>
+            <span class="skill-badge">Алгоритмы</span>
+          </div>
+        </article>
+
+        <article class="project">
+          <div>
+            <h3>Интерактивный тест по педагогике</h3>
+            <p>Мини-тест для определения стиля преподавания — HTML/JS реализация.</p>
+          </div>
+          <div class="tags">
+            <span class="skill-badge">JavaScript</span>
+            <span class="skill-badge">UX</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="card" id="skills" style="margin-bottom:18px">
+      <div class="section-title">
+        <h2 style="margin:0">Навыки и образование</h2>
+        <div class="muted">Кратко о технических навыках и учебе</div>
+      </div>
+
+      <div style="display:flex;gap:18px;flex-wrap:wrap">
+        <div style="flex:1;min-width:240px">
+          <h3>Технические</h3>
+          <ul class="muted">
+            <li>HTML, CSS, JavaScript</li>
+            <li>Python (базовый/скрипты)</li>
+            <li>MySQL, базы данных</li>
+            <li>Робототехника: конструирование, программирование микроконтроллеров</li>
+          </ul>
+        </div>
+        <div style="flex:1;min-width:240px">
+          <h3>Образование</h3>
+          <p class="muted">Казахский национальный педагогический университет имени Абая — факультет физики, математики и информатики. Специальность: Педагог информатики и робототехники.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="contact">
+      <div class="section-title">
+        <h2 style="margin:0">Связаться</h2>
+        <div class="muted">Напишите мне или скачайте резюме</div>
+      </div>
+
+      <div style="display:grid;grid-template-columns:1fr 320px;gap:16px">
+        <form onsubmit="event.preventDefault();alert('Форма отправлена (тестово)');" style="display:flex;flex-direction:column;gap:10px">
+          <input placeholder="Ваше имя" required style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit">
+          <input type="email" placeholder="Email" required style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit">
+          <textarea placeholder="Сообщение" rows="5" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit"></textarea>
+          <div>
+            <button class="btn" type="submit">Отправить</button>
+          </div>
+        </form>
+
+        <div style="align-self:start" class="muted">
+          <p>Резюме: <a href="https://drive.google.com/file/d/1E0ygOh4wQG_glkOCX-ILP5ROjlqNT3-j/view?usp=sharing" class="muted">скачать (PDF)</a></p>
+          <p>Готов обсудить проекты, помощь в подготовке к олимпиадам и курсы по робототехнике.</p>
+          <p>Хотите, чтобы я помог с наполнением сайта реальными проектами и фото — просто скажите.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="year"></span> Джанибеков Нұрсапар — портфолио. Все права не защищены — код открыт.
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    // Простая плавная навигация
+    document.querySelectorAll('nav a').forEach(a=>{
+      a.addEventListener('click', e=>{
+        e.preventDefault();
+        const id = a.getAttribute('href').slice(1);
+        const el = document.getElementById(id);
+        if(el) el.scrollIntoView({behavior:'smooth',block:'start'});
+      })
+    })
+  </script>
+</body>
+</html>
